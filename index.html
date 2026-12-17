@@ -131,6 +131,24 @@
       margin: 0;
     }
 
+    .project-group {
+      margin-top: 20px;
+    }
+
+    .project-group > h3 {
+      margin-bottom: 4px;
+    }
+
+    .project-group article {
+      grid-template-columns: 1fr;
+      gap: 4px;
+    }
+
+    .project-group h4 {
+      margin: 0;
+      font-size: 1.15rem;
+    }
+
     .d,
     .w {
       color: var(--mut);
@@ -191,21 +209,21 @@
   <main>
     <h2>Projekte</h2>
 
-    <article>
-      <p class="d">Java</p>
-      <div>
-        <h3><a href="https://github.com/youssef457/a1-wortschatz-trainer">A1-Wortschatztrainer</a></h3>
-        <p>Vokabelquiz für die Konsole zum Deutschlernen: zufällige Wörter ohne Wiederholung, wählbare Rundenlänge, mehrere richtige Antworten und Live-Punktestand.</p>
-      </div>
-    </article>
-
-    <article>
-      <p class="d">Java, Swing</p>
-      <div>
-        <h3><a href="https://github.com/youssef457/Java-Swing-Calculator">Taschenrechner</a></h3>
-        <p>Desktop-Rechner mit grafischer Oberfläche: Grundrechenarten, Wurzel, Prozent, Vorzeichenwechsel und Fehlermeldungen bei ungültigen Eingaben.</p>
-      </div>
-    </article>
+    <section class="project-group" aria-labelledby="projects-java">
+      <h3 id="projects-java">Java</h3>
+      <article>
+        <div>
+          <h4><a href="https://github.com/youssef457/a1-wortschatz-trainer">A1-Wortschatztrainer</a></h4>
+          <p>Vokabelquiz für die Konsole zum Deutschlernen: zufällige Wörter ohne Wiederholung, wählbare Rundenlänge, mehrere richtige Antworten und Live-Punktestand.</p>
+        </div>
+      </article>
+      <article>
+        <div>
+          <h4><a href="https://github.com/youssef457/Java-Swing-Calculator">Taschenrechner</a></h4>
+          <p>Desktop-Rechner mit grafischer Oberfläche: Grundrechenarten, Wurzel, Prozent, Vorzeichenwechsel und Fehlermeldungen bei ungültigen Eingaben.</p>
+        </div>
+      </article>
+    </section>
 
     <h2>Kenntnisse</h2>
 
